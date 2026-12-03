@@ -2,20 +2,19 @@ node_modules/
 dist/
 .DS_Store
 *.log
-# Generated HTML pages (rebuilt from src/data + src/templates)
-index.html
-about/
-programme/
-faculty/
-life/
-placements/
-announcements/
-batches/
-contact/
-privacy/
-accessibility/
-terms/
-sitemap/
-404.html
-public/sitemap.xml
-base_iter
+# Generated HTML pages at repo root (rebuilt from src/data + src/templates)
+/index.html
+/about/
+/programme/
+/faculty/
+/life/
+/placements/
+/announcements/
+/batches/
+/contact/
+/privacy/
+/accessibility/
+/terms/
+/sitemap/
+/404.html
+/public/sitemap.xml

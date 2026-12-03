@@ -1,0 +1,156 @@
+[
+  {
+    "id": "ach-1",
+    "title": "Justice Fathima Beevi Memorial National Moot 2.0",
+    "category": "moot",
+    "year": "2026",
+    "detail": "SNU · Aug 2026 — Srinjoy N. Chowdhury, Tarun, Purushottam Jha",
+    "studentIds": [
+      "2025-purushottam-jha",
+      "2025-srinjoy-nag-chowdhury",
+      "2025-tarun"
+    ]
+  },
+  {
+    "id": "ach-2",
+    "title": "4th CARCIL–CNLU Conference on Securities Laws",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "CNLU Patna · Sep 2026 — Srinjoy N. Chowdhury, Sarode K. Milind",
+    "studentIds": [
+      "2025-sarode-kanakadri-milind",
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-3",
+    "title": "National Virtual IPR Essay Competition 2.0",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "HPNLU Shimla · 2026 — Gyanchith Hari",
+    "studentIds": [
+      "2025-gyanchith-hari"
+    ]
+  },
+  {
+    "id": "ach-4",
+    "title": "National IP Essay Competition 2026",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "Amrita, Coimbatore · 2026 — Gyanchith Hari",
+    "studentIds": [
+      "2025-gyanchith-hari"
+    ]
+  },
+  {
+    "id": "ach-5",
+    "title": "Inter-IIT 14.0 Student Academic Conference (Gold)",
+    "category": "essay-research",
+    "year": "2025",
+    "detail": "IIT Patna · Dec 2025 — Srinjoy N. Chowdhury, IIT KGP contingent",
+    "studentIds": [
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-6",
+    "title": "6th Adamas Moot Court Competition",
+    "category": "moot",
+    "year": "2026",
+    "detail": "Adamas University · Apr 2026 — Tarun, Purushottam Jha, Srinjoy N. Chowdhury",
+    "studentIds": [
+      "2025-purushottam-jha",
+      "2025-srinjoy-nag-chowdhury",
+      "2025-tarun"
+    ]
+  },
+  {
+    "id": "ach-7",
+    "title": "13th RMLNLU–Luthra & Luthra Legal Writing Competition",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "RMLNLU · 2026 — Srinjoy N. Chowdhury · internship offer from Luthra & Luthra",
+    "studentIds": [
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-8",
+    "title": "National Virtual IPR Essay Competition 2.0",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "HPNLU Shimla · 2026 — Srinjoy N. Chowdhury",
+    "studentIds": [
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-9",
+    "title": "Surana & Surana Judex 4.0 (2nd runner-up)",
+    "category": "moot",
+    "year": "2026",
+    "detail": "Kalinga University · Aug 2026 — Purushottam Jha, Srinjoy N. Chowdhury, Tarun",
+    "studentIds": [
+      "2025-purushottam-jha",
+      "2025-srinjoy-nag-chowdhury",
+      "2025-tarun"
+    ]
+  },
+  {
+    "id": "ach-10",
+    "title": "Dexon Global IP Moot Court Competition 2026 (Quarterfinalists)",
+    "category": "moot",
+    "year": "2026",
+    "detail": "Dexon Global Centre for Legal Studies · Online · Jul–Aug 2026 — Shaleen Singh, Athith Roy T, Gyanchith Hari",
+    "studentIds": [
+      "2025-ashish-pratap-singh",
+      "2025-athith-roy-t",
+      "2025-gaurav-singh",
+      "2025-gyanchith-hari",
+      "2025-nikky-singh",
+      "2025-shaleen-singh",
+      "2025-vaishali-singh"
+    ]
+  },
+  {
+    "id": "ach-11",
+    "title": "5th NLUJ–CSBF Essay Competition (Top 5)",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "NLU Jodhpur · 2026 — Srinjoy N. Chowdhury",
+    "studentIds": [
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-12",
+    "title": "Global Conference on Sky Forensics",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "MNLU Mumbai · 2026 — Sarode K. Milind",
+    "studentIds": [
+      "2025-sarode-kanakadri-milind"
+    ]
+  },
+  {
+    "id": "ach-13",
+    "title": "MCIP 6.0",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "IIT Kharagpur · Mar 2026 — Srinjoy N. Chowdhury, Sarode K. Milind",
+    "studentIds": [
+      "2025-sarode-kanakadri-milind",
+      "2025-srinjoy-nag-chowdhury"
+    ]
+  },
+  {
+    "id": "ach-14",
+    "title": "Research presentation",
+    "category": "essay-research",
+    "year": "2026",
+    "detail": "IISER Mohali — Shruti Rajan Gajbhiye",
+    "studentIds": [
+      "2025-shruti-rajan-gajbhiye"
+    ]
+  }
+]

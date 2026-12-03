@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="school-bldg-title school-bldg-desc">
+  <title id="school-bldg-title">RGSoIPL Academic Building Placeholder</title>
+  <desc id="school-bldg-desc">Placeholder architectural graphic representing the Rajiv Gandhi School of Intellectual Property Law building at IIT Kharagpur.</desc>
+  <rect width="800" height="480" fill="#F6F3EC"/>
+  <rect x="120" y="140" width="560" height="230" fill="#FFFFFF" stroke="#1C2426" stroke-width="2"/>
+  <rect x="110" y="124" width="580" height="16" fill="#1B4A4E"/>
+  <rect x="330" y="210" width="140" height="160" fill="#EAE5DA" stroke="#1C2426" stroke-width="1.5"/>
+  <g fill="#EAE5DA" stroke="#1B4A4E" stroke-width="1.5">
+    <rect x="155" y="180" width="52" height="56"/><rect x="235" y="180" width="52" height="56"/>
+    <rect x="513" y="180" width="52" height="56"/><rect x="593" y="180" width="52" height="56"/>
+    <rect x="155" y="268" width="52" height="56"/><rect x="235" y="268" width="52" height="56"/>
+    <rect x="513" y="268" width="52" height="56"/><rect x="593" y="268" width="52" height="56"/>
+  </g>
+  <line x1="60" y1="370" x2="740" y2="370" stroke="#1B4A4E" stroke-width="2"/>
+  <text x="400" y="424" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#5A6466">RGSoIPL Building — pair with verified School photograph (credit Biswarup Ganguly, CC BY 3.0 if Wikimedia image used)</text>
+</svg>

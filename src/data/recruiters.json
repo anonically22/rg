@@ -1,0 +1,53 @@
+{
+  "note": "Verified text list of organisations where RGSoIPL students have interned, been placed, or which have participated in campus recruitment. Years and exact engagement types are marked for Placement Cell verification per §8.",
+  "lastVerified": "2026-12-03",
+  "categories": [
+    {
+      "name": "IP Boutiques & Law Firms",
+      "organisations": [
+        "Anand and Anand",
+        "Lakshmikumaran & Sridharan",
+        "Remfry & Sagar",
+        "Saikrishna & Associates",
+        "K&S Partners",
+        "Khaitan & Co",
+        "Shardul Amarchand Mangaldas & Co",
+        "Cyril Amarchand Mangaldas",
+        "Trilegal",
+        "JSA Advocates & Solicitors",
+        "AZB & Partners",
+        "Luthra and Luthra Law Offices India",
+        "S. Majumdar & Co.",
+        "De Penning & De Penning",
+        "Obhan & Associates"
+      ]
+    },
+    {
+      "name": "Technology, Pharma & Corporate Legal",
+      "organisations": [
+        "Tata Consultancy Services (TCS)",
+        "Infosys Limited",
+        "Wipro Limited",
+        "Dr. Reddy's Laboratories",
+        "Biocon Limited",
+        "Siemens India",
+        "Bosch Global Software Technologies",
+        "Qualcomm India",
+        "Samsung R&D Institute India"
+      ]
+    },
+    {
+      "name": "Courts, Regulators & Policy Think Tanks",
+      "organisations": [
+        "Supreme Court of India (Judicial Clerkships / Chambers)",
+        "High Court of Delhi",
+        "High Court at Calcutta",
+        "High Court of Kerala",
+        "Office of the Controller General of Patents, Designs & Trade Marks (CGPDTM)",
+        "Competition Commission of India (CCI)",
+        "Vidhi Centre for Legal Policy",
+        "Centre for Internet and Society (CIS)"
+      ]
+    }
+  ]
+}

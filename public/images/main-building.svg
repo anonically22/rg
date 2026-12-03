@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="main-bldg-title main-bldg-desc">
+  <title id="main-bldg-title">IIT Kharagpur Main Building Architectural Line Illustration</title>
+  <desc id="main-bldg-desc">Simplified architectural elevation of the IIT Kharagpur Main Building with its central clock tower and colonnaded wings.</desc>
+  <rect width="960" height="520" fill="#EAE5DA"/>
+  <!-- Horizon & lawn -->
+  <rect x="0" y="420" width="960" height="100" fill="#DCE2DC"/>
+  <line x1="40" y1="420" x2="920" y2="420" stroke="#1B4A4E" stroke-width="2"/>
+  <!-- Left & Right Colonnaded Wings -->
+  <rect x="90" y="255" width="300" height="165" fill="#F6F3EC" stroke="#1C2426" stroke-width="2"/>
+  <rect x="570" y="255" width="300" height="165" fill="#F6F3EC" stroke="#1C2426" stroke-width="2"/>
+  <rect x="82" y="242" width="316" height="13" fill="#1B4A4E"/>
+  <rect x="562" y="242" width="316" height="13" fill="#1B4A4E"/>
+  <!-- Wing Columns / Windows -->
+  <g stroke="#1B4A4E" stroke-width="1.5" fill="#EAE5DA">
+    <rect x="115" y="280" width="32" height="52"/><rect x="165" y="280" width="32" height="52"/>
+    <rect x="215" y="280" width="32" height="52"/><rect x="265" y="280" width="32" height="52"/>
+    <rect x="315" y="280" width="32" height="52"/>
+    <rect x="115" y="352" width="32" height="68"/><rect x="165" y="352" width="32" height="68"/>
+    <rect x="215" y="352" width="32" height="68"/><rect x="265" y="352" width="32" height="68"/>
+    <rect x="315" y="352" width="32" height="68"/>
+
+    <rect x="613" y="280" width="32" height="52"/><rect x="663" y="280" width="32" height="52"/>
+    <rect x="713" y="280" width="32" height="52"/><rect x="763" y="280" width="32" height="52"/>
+    <rect x="813" y="280" width="32" height="52"/>
+    <rect x="613" y="352" width="32" height="68"/><rect x="663" y="352" width="32" height="68"/>
+    <rect x="713" y="352" width="32" height="68"/><rect x="763" y="352" width="32" height="68"/>
+    <rect x="813" y="352" width="32" height="68"/>
+  </g>
+  <!-- Central Block & Tower -->
+  <rect x="390" y="210" width="180" height="210" fill="#FFFFFF" stroke="#1C2426" stroke-width="2"/>
+  <rect x="430" y="96" width="100" height="114" fill="#FFFFFF" stroke="#1C2426" stroke-width="2"/>
+  <polygon points="424,96 480,48 536,96" fill="#1B4A4E" stroke="#1C2426" stroke-width="2"/>
+  <line x1="480" y1="24" x2="480" y2="48" stroke="#1C2426" stroke-width="2"/>
+  <!-- Clock Face -->
+  <circle cx="480" cy="146" r="22" fill="#F6F3EC" stroke="#1B4A4E" stroke-width="2"/>
+  <line x1="480" y1="146" x2="480" y2="132" stroke="#1C2426" stroke-width="2"/>
+  <line x1="480" y1="146" x2="491" y2="146" stroke="#1C2426" stroke-width="2"/>
+  <!-- Central Portico -->
+  <rect x="420" y="290" width="120" height="130" fill="#EAE5DA" stroke="#1C2426" stroke-width="1.5"/>
+  <line x1="450" y1="290" x2="450" y2="420" stroke="#1C2426" stroke-width="2"/>
+  <line x1="480" y1="290" x2="480" y2="420" stroke="#1C2426" stroke-width="2"/>
+  <line x1="510" y1="290" x2="510" y2="420" stroke="#1C2426" stroke-width="2"/>
+  <text x="480" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#5A6466">IIT Kharagpur Main Building (Illustration placeholder — replace with verified landscape artwork)</text>
+</svg>

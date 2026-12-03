@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@import "@fontsource/source-serif-4/400.css";
+@import "@fontsource/source-serif-4/600.css";
+@import "@fontsource/source-serif-4/700.css";
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/500.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/source-sans-3/700.css";
+
+@theme {
+  --color-ink: #1C2426;
+  --color-paper: #F6F3EC;
+  --color-surface: #FFFFFF;
+  --color-school: #1B4A4E;
+  --color-muted: #5A6466;
+  --color-rule: #D6D0C4;
+
+  --color-batch-2026: #23396B;
+  --color-batch-2025: #245233;
+  --color-batch-2024: #8E2F25;
+
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --batch: #1B4A4E;
+  --batch-tint: #EFF4F4;
+}
+
+[data-batch="2026"] {
+  --batch: #23396B;
+  --batch-tint: #EEF1F7;
+}
+
+[data-batch="2025"] {
+  --batch: #245233;
+  --batch-tint: #EDF4EF;
+}
+
+[data-batch="2024"] {
+  --batch: #8E2F25;
+  --batch-tint: #F8EFEE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: var(--color-ink);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+  }
+
+  a {
+    color: var(--color-school);
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-school);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.prose-measure {
+  max-width: 68ch;
+}
+
+.batch-accent {
+  color: var(--batch);
+}
+
+.batch-bg {
+  background-color: var(--batch);
+  color: #FFFFFF;
+}
+
+.batch-tint-bg {
+  background-color: var(--batch-tint);
+}
+
+.batch-border {
+  border-color: var(--batch);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-school);
+  color: #FFFFFF;
+  padding: 0.625rem 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* Print styles for student profiles and institutional pages */
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print,
+  .draft-banner {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: none !important;
+  }
+}

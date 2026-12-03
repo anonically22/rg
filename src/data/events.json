@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ip-symposium-2027",
+    "title": "Annual Symposium on AI, Standards & Patent Governance",
+    "date": "2027-02-14",
+    "endDate": "2027-02-15",
+    "location": "RGSoIPL Seminar Hall, IIT Kharagpur",
+    "category": "Conference",
+    "description": "Two-day academic and practitioner symposium examining standard essential patents, generative AI copyright, and sovereign compute policy."
+  },
+  {
+    "id": "national-conference-2026",
+    "title": "4th National Conference on Access to Justice & Pro Bono Advocacy",
+    "date": "2026-10-03",
+    "endDate": "2026-10-04",
+    "location": "IIT Kharagpur",
+    "category": "Conference",
+    "description": "Organised by the Pro Bono Club, bringing together legal aid clinics, advocates, and scholars."
+  },
+  {
+    "id": "research-colloquium-2025",
+    "title": "7th RGSoIPL Research Colloquium",
+    "date": "2025-10-24",
+    "endDate": "2025-10-26",
+    "location": "RGSoIPL, IIT Kharagpur",
+    "category": "Colloquium",
+    "description": "Annual research colloquium featuring peer-reviewed student and doctoral papers across intellectual property and regulatory law."
+  },
+  {
+    "id": "inter-iit-tech-14",
+    "title": "Inter-IIT 14.0 Student Academic Conference & Tech Meet",
+    "date": "2025-12-18",
+    "endDate": "2025-12-21",
+    "location": "IIT Campus",
+    "category": "Competition",
+    "description": "RGSoIPL students represented IIT Kharagpur in policy and IP-strategy tracks, earning Gold."
+  }
+]

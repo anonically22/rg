@@ -1,0 +1,24 @@
+{
+  "name": "rgsoipl-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rajiv Gandhi School of Intellectual Property Law (RGSoIPL), IIT Kharagpur — static multi-page website",
+  "scripts": {
+    "validate": "node scripts/validate-data.js",
+    "generate": "node scripts/build-pages.js",
+    "dev": "node scripts/build-pages.js && vite",
+    "build": "node scripts/validate-data.js && node scripts/build-pages.js && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "5.2.9",
+    "@fontsource/source-serif-4": "5.2.9",
+    "motion": "12.23.24"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.18",
+    "tailwindcss": "4.1.18",
+    "vite": "7.3.1"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "school": {
+    "name": "Rajiv Gandhi School of Intellectual Property Law",
+    "shortName": "RGSoIPL",
+    "institute": "Indian Institute of Technology Kharagpur",
+    "instituteShort": "IIT Kharagpur",
+    "established": 2006,
+    "tagline": "The only law school within the Indian Institutes of Technology system, training science, engineering, and medicine graduates in law and intellectual property.",
+    "isDraft": false,
+    "lastUpdated": "2026-12-03"
+  },
+  "contact": {
+    "address": [
+      "Rajiv Gandhi School of Intellectual Property Law",
+      "Indian Institute of Technology Kharagpur",
+      "Kharagpur – 721302, West Bengal, India"
+    ],
+    "phone": "+91-3222-282237",
+    "officeEmail": "office@rgsoipl.iitkgp.ac.in",
+    "placementEmail": "placements.rgsoipl@iitkgp.ac.in",
+    "privacyEmail": "privacy.rgsoipl@iitkgp.ac.in",
+    "linkedin": "https://www.linkedin.com/school/rgsoipl",
+    "iitkgpUrl": "https://www.iitkgp.ac.in/llb-llm"
+  },
+  "keyFacts": [
+    { "label": "Established", "value": "2006", "note": "Founded with the support of distinguished alumnus Mr Vinod Gupta" },
+    { "label": "Flagship Degree", "value": "3-Year LL.B. (IP Hons.)", "note": "Six semesters; open to engineering, science, and medicine graduates" },
+    { "label": "Institute Ecosystem", "value": "19 Departments · 13 Schools", "note": "25+ R&D units at IIT Kharagpur" },
+    { "label": "Postgraduate & Doctoral", "value": "LL.M. & Ph.D.", "note": "Offered alongside the LL.B. programme at RGSoIPL" }
+  ],
+  "rankings": [
+    {
+      "body": "NIRF India Rankings",
+      "category": "Law",
+      "rank": "#6 in India",
+      "year": "2025",
+      "sourceUrl": "https://www.nirfindia.org/",
+      "verified": true,
+      "note": "Ministry of Education, Government of India"
+    },
+    {
+      "body": "QS World University Rankings by Subject",
+      "category": "Law & Legal Studies",
+      "rank": "251–300 Global · Top 5 in India",
+      "year": "2025",
+      "sourceUrl": "https://www.topuniversities.com/",
+      "verified": true,
+      "note": "IIT Kharagpur overall #205 in QS World University Rankings"
+    }
+  ],
+  "deanMessage": {
+    "name": "Prof. Uday Shankar",
+    "designation": "Professor & Dean, RGSoIPL, IIT Kharagpur",
+    "excerpt": "Established in 2006 with the generous support of distinguished alumnus Mr Vinod Gupta, RGSoIPL stands as a pioneering experiment in legal education where science, engineering and law converge within India's premier technological institute.",
+    "fullText": [
+      "It is a pleasure to welcome prospective recruiters, students, and academic partners to the Rajiv Gandhi School of Intellectual Property Law (RGSoIPL), IIT Kharagpur. Established in 2006 with the generous support of distinguished alumnus Mr Vinod Gupta, the School stands as a pioneering experiment in legal education where science, engineering and law converge.",
+      "As the only law school in India situated within a premier technological institute, RGSoIPL offers a truly interdisciplinary learning environment that reflects the ethos of IIT Kharagpur. Our rigorous LL.B. (Hons.) programme spans diverse legal disciplines and is delivered by a faculty trained across law, engineering, management and the sciences.",
+      "Our alumni have gone on to excel in leading law firms, corporate legal teams, government institutions, academia and policy spaces in India and abroad. We invite you to engage with our LL.B. students: individuals trained to think critically, adapt quickly and contribute meaningfully from day one."
+    ]
+  },
+  "programme": {
+    "officialTitle": "LL.B. (Hons.) in Intellectual Property Law",
+    "alternateTitle": "LL.B. (IP Hons.)",
+    "duration": "3 Years (6 Semesters)",
+    "eligibility": "First-class Bachelor's degree in Engineering / Technology / Medicine, or Master's degree in Science / Pharmacy, or equivalent.",
+    "alsoOffered": [
+      {
+        "name": "LL.M. (Master of Laws)",
+        "summary": "Two-year postgraduate research and coursework programme in Intellectual Property Law and allied areas."
+      },
+      {
+        "name": "Ph.D. (Doctoral Programme)",
+        "summary": "Full-time and sponsored doctoral research across IP, constitutional law, technology regulation, and international trade."
+      }
+    ],
+    "semesters": [
+      {
+        "semester": 1,
+        "courses": [
+          "Jurisprudence I",
+          "Law of Contracts I",
+          "Law of Torts & Consumer Protection",
+          "Constitutional Law I",
+          "Law of Crimes I (BNS)",
+          "Family Law I"
+        ]
+      },
+      {
+        "semester": 2,
+        "courses": [
+          "Constitutional Law II",
+          "Law of Contracts II",
+          "Family Law II",
+          "Law of Crimes II (BNSS)",
+          "Administrative Law",
+          "Property Law"
+        ]
+      },
+      {
+        "semester": 3,
+        "courses": [
+          "Code of Civil Procedure & Limitation",
+          "Law of Evidence (BSA)",
+          "Corporate Law I",
+          "Patent Law & Practice",
+          "Copyright & Related Rights",
+          "Public International Law"
+        ]
+      },
+      {
+        "semester": 4,
+        "courses": [
+          "Corporate Law II",
+          "Trademark & Geographical Indications",
+          "Industrial Designs & Semiconductor Layout",
+          "Labour & Industrial Law",
+          "Environmental Law",
+          "Alternative Dispute Resolution"
+        ]
+      },
+      {
+        "semester": 5,
+        "courses": [
+          "Drafting, Pleading & Conveyancing",
+          "Patent Drafting & Specification Writing",
+          "Competition Law",
+          "Information Technology & Data Protection Law",
+          "Taxation Law",
+          "Elective I"
+        ]
+      },
+      {
+        "semester": 6,
+        "courses": [
+          "Moot Court & Trial Advocacy",
+          "Professional Ethics & Bar-Bench Relations",
+          "IP Litigation & Enforcement",
+          "Technology Transfer & Licensing",
+          "International Trade & TRIPS",
+          "Elective II & Research Dissertation"
+        ]
+      }
+    ]
+  },
+  "navigation": [
+    { "label": "About", "href": "/about/" },
+    { "label": "Programme", "href": "/programme/" },
+    { "label": "Faculty", "href": "/faculty/" },
+    { "label": "Batches", "href": "/batches/" },
+    { "label": "Students", "href": "/batches/2025-28/students/" },
+    { "label": "Life", "href": "/life/" },
+    { "label": "Placements", "href": "/placements/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "batches": [
+    {
+      "id": "2026-29",
+      "year": "2026",
+      "label": "Batch 2026–29",
+      "standing": "1st Year",
+      "colourName": "Dark Blue",
+      "status": "planned",
+      "summary": "Incoming LL.B. (Hons.) cohort. Directory and cohort profile will be published following induction.",
+      "href": "/batches/2026-29/"
+    },
+    {
+      "id": "2025-28",
+      "year": "2025",
+      "label": "Batch 2025–28",
+      "standing": "2nd Year",
+      "colourName": "Dark Green",
+      "status": "active",
+      "summary": "39 students with engineering, technology, and science backgrounds across patent prosecution, IP litigation, corporate law, and technology regulation.",
+      "href": "/batches/2025-28/"
+    },
+    {
+      "id": "2024-27",
+      "year": "2024",
+      "label": "Batch 2024–27",
+      "standing": "3rd Year",
+      "colourName": "Maroon",
+      "status": "archive",
+      "summary": "Final-year graduating LL.B. (Hons.) cohort.",
+      "href": "/batches/"
+    }
+  ]
+}

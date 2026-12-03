@@ -1,0 +1,254 @@
+[
+  {
+    "id": "prof-uday-shankar",
+    "name": "Prof. Uday Shankar",
+    "designation": "Professor & Dean",
+    "photo": "prof-uday-shankar.webp",
+    "areas": [
+      "Constitutional Law",
+      "Socio-Economic Rights",
+      "Energy Law",
+      "Public Law and IP Interface"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-dipa-dube",
+    "name": "Prof. Dipa Dube",
+    "designation": "Professor",
+    "photo": "prof-dipa-dube.webp",
+    "areas": [
+      "Gender Violence",
+      "Crimes against Women",
+      "Police & Prison",
+      "Victims of Crimes"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-indrajit-dube",
+    "name": "Prof. Indrajit Dube",
+    "designation": "Professor",
+    "photo": "prof-indrajit-dube.webp",
+    "areas": [
+      "Corporate Law & Governance",
+      "Environmental Governance",
+      "Corporate Insolvency"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-padmavati-manchikanti",
+    "name": "Prof. Padmavati Manchikanti",
+    "designation": "Professor",
+    "photo": "prof-padmavati-manchikanti.webp",
+    "areas": [
+      "Plant Secondary Metabolic Pathways",
+      "Recombinant Drug Regulation and IP Aspects",
+      "Bioenergy IP and Commercialisation",
+      "Implementation of IP Laws",
+      "Biodiversity Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-raju-k-d",
+    "name": "Prof. Raju K D",
+    "designation": "Professor",
+    "photo": "prof-raju-k-d.webp",
+    "areas": [
+      "International Law",
+      "Intellectual Property Law",
+      "International Economic and Trade Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-niharika-sahoo-bhattacharya",
+    "name": "Prof. Niharika Sahoo Bhattacharya",
+    "designation": "Associate Professor · Faculty Advisor, Batch 2025–28 · Internship In-Charge",
+    "photo": "prof-niharika-sahoo-bhattacharya.webp",
+    "areas": [
+      "Biotechnology and IPR",
+      "Trademark",
+      "Intellectual Property Law",
+      "Geographical Indication",
+      "Patent Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-s-r-subramanian",
+    "name": "Prof. S R Subramanian",
+    "designation": "Associate Professor",
+    "photo": "prof-s-r-subramanian.webp",
+    "areas": [
+      "International Law",
+      "International Investment Law",
+      "International Commercial Arbitration",
+      "International Human Rights Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-abhishek-trivedi",
+    "name": "Prof. Abhishek Trivedi",
+    "designation": "Assistant Professor Grade-I · Internship In-Charge",
+    "photo": "prof-abhishek-trivedi.webp",
+    "areas": [
+      "Public International Law",
+      "Environmental Laws",
+      "Law and Climate Change",
+      "International Environmental Dispute Settlement",
+      "Climate Change Litigation"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-arindam-basu",
+    "name": "Prof. Arindam Basu",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-arindam-basu.webp",
+    "areas": [
+      "Climate Change Adaptation & Mitigation",
+      "Contract Law and Related Theories",
+      "Law and Neuroscience",
+      "Competition Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-avnish-bhatt",
+    "name": "Prof. Avnish Bhatt",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-avnish-bhatt.webp",
+    "areas": [
+      "Constitutional Law",
+      "Gender Violence",
+      "Administrative Law",
+      "Public Law",
+      "Human Rights, Humanitarian & Refugee Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-balraj-kaur-sidhu",
+    "name": "Prof. Balraj Kaur Sidhu",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-balraj-kaur-sidhu.webp",
+    "areas": [
+      "International Law",
+      "Environmental Law",
+      "Information Technology Law",
+      "International Human Rights Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-gouri-ashok-gargate",
+    "name": "Prof. Gouri Ashok Gargate",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-gouri-ashok-gargate.webp",
+    "areas": [
+      "IP Laws and Traditional Knowledge",
+      "Emerging Areas of Technology & IP",
+      "IP & Competition Law",
+      "Open Innovation",
+      "IP Audit, Valuation and Portfolio",
+      "IP Management and Technology Transfer"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-narendran-thiruthy",
+    "name": "Prof. Narendran Thiruthy",
+    "designation": "Assistant Professor Grade-I · Placement In-Charge",
+    "photo": "prof-narendran-thiruthy.webp",
+    "areas": [
+      "Intellectual Property Theory",
+      "IP Philosophy and Theories of Creativity",
+      "Biodiversity Law and Governance",
+      "Protection of Cultural Property",
+      "Intellectual Property Law"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-neeraj-kumar-gupta",
+    "name": "Prof. Neeraj Kumar Gupta",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-neeraj-kumar-gupta.webp",
+    "areas": [
+      "Criminal Law",
+      "Environmental Law",
+      "Environmental Governance"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-prakash-sharma",
+    "name": "Prof. Prakash Sharma",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-prakash-sharma.webp",
+    "areas": [
+      "International Law",
+      "Criminal Law",
+      "Administrative Law",
+      "Legal System Reform"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-shakti-deb",
+    "name": "Prof. Shakti Deb",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-shakti-deb.webp",
+    "areas": [
+      "Business Sustainability",
+      "Corporate Insolvency",
+      "Law of Corporate Finance",
+      "Company Law",
+      "Corporate Social Responsibility"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-shreya-matilal",
+    "name": "Prof. Shreya Matilal",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-shreya-matilal.webp",
+    "areas": [
+      "Copyright Law in the Digital Era",
+      "Legal Philosophy",
+      "Artificial Intelligence"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-shuvro-prosun-sarker",
+    "name": "Prof. Shuvro Prosun Sarker",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-shuvro-prosun-sarker.webp",
+    "areas": [
+      "Human Rights, Humanitarian & Refugee Law",
+      "Constitutional Law (Post-Puttaswamy)",
+      "Access to Justice, Clinical & Continuing Legal Education",
+      "Personal (Family) Laws & Property",
+      "Technology & Non-discrimination"
+    ],
+    "distinguished": false
+  },
+  {
+    "id": "prof-varuna-chakraborty",
+    "name": "Prof. Varuna Chakraborty",
+    "designation": "Assistant Professor Grade-I",
+    "photo": "prof-varuna-chakraborty.webp",
+    "areas": [
+      "Victims of Crimes",
+      "Sexual and Gender-based Violence",
+      "Criminal Law",
+      "Constitutional Law"
+    ],
+    "distinguished": false
+  }
+]
